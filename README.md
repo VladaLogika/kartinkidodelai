@@ -1,0 +1,2 @@
+# kartinkidodelai
+RELISSSS CORE
